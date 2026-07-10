@@ -24,6 +24,27 @@
   }
 
   /* ============================================
+     IMAGES — ALL PLACEHOLDER PHOTOS LIVE HERE
+     To change a photo, just replace the URL inside
+     the url('...') for that image. Nothing else
+     needs to change anywhere else in the file.
+     ============================================ */
+  :root {
+    --img-hero:        url('https://placehold.co/320x220/FD5068/FFFFFF?text=IMAGE+1');   /* Hero swipe card photo */
+    --img-about:       url('https://placehold.co/500x400/FF9A8B/FFFFFF?text=IMAGE+2');   /* About section photo */
+    --img-product-1:   url('https://placehold.co/400x180/FD5068/FFFFFF?text=IMAGE+3');   /* Product 1: Standard Horse Leg Set */
+    --img-product-2:   url('https://placehold.co/400x180/E0245E/FFFFFF?text=IMAGE+4');   /* Product 2: Custom Fitting Service */
+    --img-product-3:   url('https://placehold.co/400x180/FF9A8B/FFFFFF?text=IMAGE+5');   /* Product 3: Rugged Trail Legs */
+    --img-product-4:   url('https://placehold.co/400x180/FD5068/FFFFFF?text=IMAGE+6');   /* Product 4: Maintenance & Repair */
+    --img-gallery-1:   url('https://placehold.co/300x200/FD5068/FFFFFF?text=IMAGE+7');   /* Gallery photo 1 */
+    --img-gallery-2:   url('https://placehold.co/300x200/E0245E/FFFFFF?text=IMAGE+8');   /* Gallery photo 2 */
+    --img-gallery-3:   url('https://placehold.co/300x200/FF9A8B/FFFFFF?text=IMAGE+9');   /* Gallery photo 3 */
+    --img-gallery-4:   url('https://placehold.co/300x200/FD5068/FFFFFF?text=IMAGE+10');  /* Gallery photo 4 */
+    --img-gallery-5:   url('https://placehold.co/300x200/E0245E/FFFFFF?text=IMAGE+11');  /* Gallery photo 5 */
+    --img-gallery-6:   url('https://placehold.co/300x200/FF9A8B/FFFFFF?text=IMAGE+12');  /* Gallery photo 6 */
+  }
+
+  /* ============================================
      RESET & BASE
      ============================================ */
   * {
@@ -42,6 +63,13 @@
   img {
     max-width: 100%;
     display: block;
+  }
+
+  /* Generic photo-box: used everywhere an image variable is applied */
+  .photo-box {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
   }
 
   section {
@@ -185,12 +213,6 @@
     text-align: left;
   }
 
-  .hero-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-  }
-
   .hero-card-info {
     padding: 16px 20px;
   }
@@ -230,11 +252,6 @@
     max-width: 400px;
   }
 
-  .about-image img {
-    border-radius: 20px;
-    box-shadow: 0 15px 30px var(--color-shadow);
-  }
-
   .about-text h2 {
     font-size: 2rem;
     margin-bottom: 20px;
@@ -270,12 +287,6 @@
 
   .product-card:hover {
     transform: translateY(-6px);
-  }
-
-  .product-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
   }
 
   .product-info {
@@ -322,12 +333,6 @@
     overflow: hidden;
     box-shadow: 0 8px 20px var(--color-shadow);
     background: var(--color-card);
-  }
-
-  .gallery-item img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
   }
 
   .gallery-caption {
@@ -420,8 +425,8 @@
 
     <!-- Tinder-style swipe card as a visual centerpiece -->
     <div class="hero-card">
-      <!-- PLACEHOLDER IMAGE: replace with your own hero/product photo -->
-      <img src="https://placehold.co/320x220/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image of a goat wearing horse legs — replace with real photo">
+      <!-- IMAGE 1 — see --img-hero in the IMAGES block at the top of the CSS -->
+      <div class="photo-box hero-card-img" style="background-image: var(--img-hero); height: 220px;" role="img" aria-label="Placeholder image of a goat wearing horse legs — replace with real photo"></div>
       <div class="hero-card-info">
         <h3>Thunder, age 4</h3>
         <span>Standard Horse Leg Set · 2 miles away</span>
@@ -441,8 +446,8 @@
         <p>Founded by a team of veterinarians and prosthetic specialists, we've helped hundreds of goats get back on their feet (all four of them).</p>
       </div>
       <div class="about-image">
-        <!-- PLACEHOLDER IMAGE: replace with a real photo of your team, workshop, or a fitted goat -->
-        <img src="https://placehold.co/500x400/FF9A8B/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for about section — replace with real photo">
+        <!-- IMAGE 2 — see --img-about in the IMAGES block at the top of the CSS -->
+        <div class="photo-box" style="background-image: var(--img-about); height: 400px; border-radius: 20px; box-shadow: 0 15px 30px var(--color-shadow);" role="img" aria-label="Placeholder image for about section — replace with real photo"></div>
       </div>
     </div>
   </section>
@@ -457,8 +462,8 @@
       <div class="card-grid">
 
         <div class="product-card">
-          <!-- PLACEHOLDER IMAGE: replace with real product photo -->
-          <img src="https://placehold.co/400x180/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for Standard Horse Leg Set — replace with real photo">
+          <!-- IMAGE 3 — see --img-product-1 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-product-1); height: 180px;" role="img" aria-label="Placeholder image for Standard Horse Leg Set — replace with real photo"></div>
           <div class="product-info">
             <h3>Standard Horse Leg Set</h3>
             <p>Durable, all-purpose horse legs for everyday grazing and mild trotting.</p>
@@ -467,8 +472,8 @@
         </div>
 
         <div class="product-card">
-          <!-- PLACEHOLDER IMAGE: replace with real product photo -->
-          <img src="https://placehold.co/400x180/E0245E/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for Custom Fitting Service — replace with real photo">
+          <!-- IMAGE 4 — see --img-product-2 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-product-2); height: 180px;" role="img" aria-label="Placeholder image for Custom Fitting Service — replace with real photo"></div>
           <div class="product-info">
             <h3>Custom Fitting Service</h3>
             <p>One-on-one consultation and precision fitting for your goat's unique needs.</p>
@@ -477,8 +482,8 @@
         </div>
 
         <div class="product-card">
-          <!-- PLACEHOLDER IMAGE: replace with real product photo -->
-          <img src="https://placehold.co/400x180/FF9A8B/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for Rugged Trail Legs — replace with real photo">
+          <!-- IMAGE 5 — see --img-product-3 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-product-3); height: 180px;" role="img" aria-label="Placeholder image for Rugged Trail Legs — replace with real photo"></div>
           <div class="product-info">
             <h3>Rugged Trail Legs</h3>
             <p>Reinforced legs built for rocky terrain and adventurous goats.</p>
@@ -487,8 +492,8 @@
         </div>
 
         <div class="product-card">
-          <!-- PLACEHOLDER IMAGE: replace with real product photo -->
-          <img src="https://placehold.co/400x180/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for Maintenance & Repair — replace with real photo">
+          <!-- IMAGE 6 — see --img-product-4 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-product-4); height: 180px;" role="img" aria-label="Placeholder image for Maintenance & Repair — replace with real photo"></div>
           <div class="product-info">
             <h3>Maintenance & Repair</h3>
             <p>Keep your goat's legs in top shape with regular tune-ups and repairs.</p>
@@ -510,38 +515,38 @@
       <div class="gallery-grid">
 
         <div class="gallery-item">
-          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
-          <img src="https://placehold.co/300x200/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 1 — replace with real photo">
+          <!-- IMAGE 7 — see --img-gallery-1 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-gallery-1); height: 200px;" role="img" aria-label="Placeholder gallery image 1 — replace with real photo"></div>
           <p class="gallery-caption">Daisy taking her first steps</p>
         </div>
 
         <div class="gallery-item">
-          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
-          <img src="https://placehold.co/300x200/E0245E/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 2 — replace with real photo">
+          <!-- IMAGE 8 — see --img-gallery-2 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-gallery-2); height: 200px;" role="img" aria-label="Placeholder gallery image 2 — replace with real photo"></div>
           <p class="gallery-caption">Custom fitting session</p>
         </div>
 
         <div class="gallery-item">
-          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
-          <img src="https://placehold.co/300x200/FF9A8B/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 3 — replace with real photo">
+          <!-- IMAGE 9 — see --img-gallery-3 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-gallery-3); height: 200px;" role="img" aria-label="Placeholder gallery image 3 — replace with real photo"></div>
           <p class="gallery-caption">Trail-ready and confident</p>
         </div>
 
         <div class="gallery-item">
-          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
-          <img src="https://placehold.co/300x200/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 4 — replace with real photo">
+          <!-- IMAGE 10 — see --img-gallery-4 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-gallery-4); height: 200px;" role="img" aria-label="Placeholder gallery image 4 — replace with real photo"></div>
           <p class="gallery-caption">Happy customer, happy goat</p>
         </div>
 
         <div class="gallery-item">
-          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
-          <img src="https://placehold.co/300x200/E0245E/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 5 — replace with real photo">
+          <!-- IMAGE 11 — see --img-gallery-5 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-gallery-5); height: 200px;" role="img" aria-label="Placeholder gallery image 5 — replace with real photo"></div>
           <p class="gallery-caption">Workshop craftsmanship</p>
         </div>
 
         <div class="gallery-item">
-          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
-          <img src="https://placehold.co/300x200/FF9A8B/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 6 — replace with real photo">
+          <!-- IMAGE 12 — see --img-gallery-6 in the IMAGES block at the top of the CSS -->
+          <div class="photo-box" style="background-image: var(--img-gallery-6); height: 200px;" role="img" aria-label="Placeholder gallery image 6 — replace with real photo"></div>
           <p class="gallery-caption">Ready for adventure</p>
         </div>
 
