@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leggedy Benz | Premium Horse Legs for Disabled Goats</title>
+<style>
+
+  /* ============================================
+     COLORS — edit these to re-theme the whole site
+     ============================================ */
+  :root {
+    --color-primary: #FD5068;       /* Tinder-style hot pink/red — main brand color */
+    --color-primary-dark: #E0245E;  /* darker pink for gradients/hover */
+    --color-accent: #FF9A8B;        /* soft coral accent */
+    --color-bg: #FFFFFF;            /* main background */
+    --color-bg-soft: #FFF5F6;       /* light pink section background */
+    --color-card: #FFFFFF;          /* card background */
+    --color-text-dark: #333333;     /* main body text */
+    --color-text-light: #FFFFFF;    /* text on dark/colored backgrounds */
+    --color-muted: #8A8A8A;         /* secondary/muted text */
+    --color-border: #FFD9DE;        /* light borders / dividers */
+    --color-shadow: rgba(224, 36, 94, 0.25); /* card shadow tint */
+  }
+
+  /* ============================================
+     RESET & BASE
+     ============================================ */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text-dark);
+    line-height: 1.6;
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  section {
+    padding: 80px 20px;
+  }
+
+  h1, h2, h3 {
+    font-weight: 800;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    text-align: center;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: var(--color-text-dark);
+  }
+
+  /* Placeholder image styling so it's obvious where to swap photos */
+  .placeholder-note {
+    display: block;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--color-muted);
+    margin-top: 6px;
+    font-style: italic;
+  }
+
+  /* ============================================
+     HEADER
+     ============================================ */
+  .site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 30px;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo-circle {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-light);
+    font-weight: 800;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+
+  .brand-name {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--color-primary-dark);
+  }
+
+  .header-nav a {
+    text-decoration: none;
+    color: var(--color-text-dark);
+    margin-left: 24px;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .header-nav a:hover {
+    color: var(--color-primary);
+  }
+
+  /* ============================================
+     HERO
+     ============================================ */
+  .hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 100px 20px 120px;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+    max-width: 700px;
+    margin: 0 auto 20px;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    max-width: 550px;
+    margin: 0 auto 35px;
+    opacity: 0.95;
+  }
+
+  .hero-button {
+    display: inline-block;
+    background: var(--color-text-light);
+    color: var(--color-primary-dark);
+    font-weight: 800;
+    padding: 16px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  }
+
+  /* Tinder-style stacked "swipe card" under the hero text */
+  .hero-card {
+    max-width: 320px;
+    margin: 50px auto 0;
+    background: var(--color-card);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    color: var(--color-text-dark);
+    text-align: left;
+  }
+
+  .hero-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .hero-card-info {
+    padding: 16px 20px;
+  }
+
+  .hero-card-info h3 {
+    font-size: 1.2rem;
+    color: var(--color-text-dark);
+  }
+
+  .hero-card-info span {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+
+  /* ============================================
+     ABOUT
+     ============================================ */
+  .about {
+    background: var(--color-bg-soft);
+  }
+
+  .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .about-text {
+    flex: 1 1 400px;
+    max-width: 500px;
+  }
+
+  .about-image {
+    flex: 1 1 350px;
+    max-width: 400px;
+  }
+
+  .about-image img {
+    border-radius: 20px;
+    box-shadow: 0 15px 30px var(--color-shadow);
+  }
+
+  .about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--color-primary-dark);
+  }
+
+  .about-text p {
+    color: var(--color-text-dark);
+    margin-bottom: 16px;
+  }
+
+  /* ============================================
+     PRODUCTS / SERVICES
+     ============================================ */
+  .products {
+    background: var(--color-bg);
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+  }
+
+  .product-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px var(--color-shadow);
+    transition: transform 0.2s ease;
+  }
+
+  .product-card:hover {
+    transform: translateY(-6px);
+  }
+
+  .product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .product-info {
+    padding: 20px;
+  }
+
+  .product-info h3 {
+    color: var(--color-primary-dark);
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+  }
+
+  .product-info p {
+    color: var(--color-muted);
+    font-size: 0.95rem;
+    margin-bottom: 14px;
+  }
+
+  .match-badge {
+    display: inline-block;
+    background: var(--color-primary);
+    color: var(--color-text-light);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 50px;
+  }
+
+  /* ============================================
+     GALLERY
+     ============================================ */
+  .gallery {
+    background: var(--color-bg-soft);
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  .gallery-item {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px var(--color-shadow);
+    background: var(--color-card);
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .gallery-caption {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+
+  /* ============================================
+     CONTACT
+     ============================================ */
+  .contact {
+    background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
+    color: var(--color-text-light);
+    text-align: center;
+  }
+
+  .contact .section-title {
+    color: var(--color-text-light);
+  }
+
+  .contact-box {
+    max-width: 500px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.12);
+    border-radius: 20px;
+    padding: 40px 30px;
+  }
+
+  .contact-box p {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+  }
+
+  .contact-box a {
+    color: var(--color-text-light);
+    font-weight: 700;
+    text-decoration: underline;
+  }
+
+  /* ============================================
+     FOOTER
+     ============================================ */
+  .site-footer {
+    background: var(--color-text-dark);
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9rem;
+  }
+
+  .site-footer a {
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+
+  @media (max-width: 600px) {
+    .header-nav { display: none; }
+    .hero h1 { font-size: 2.2rem; }
+  }
+
+</style>
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER (business name + logo)
+       ============================================ -->
+  <header class="site-header">
+    <div class="logo-group">
+      <div class="logo-circle">LB</div>
+      <div class="brand-name">Leggedy Benz</div>
+    </div>
+    <nav class="header-nav">
+      <a href="#about">About</a>
+      <a href="#products">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ============================================
+       HERO (big headline + short intro)
+       ============================================ -->
+  <section class="hero">
+    <h1>Find Your Perfect Leg Match</h1>
+    <p>Leggedy Benz makes premium horse legs, custom-fitted for disabled goats who deserve to stand tall, run free, and swipe right on life.</p>
+    <a href="#products" class="hero-button">Start Swiping</a>
+
+    <!-- Tinder-style swipe card as a visual centerpiece -->
+    <div class="hero-card">
+      <!-- PLACEHOLDER IMAGE: replace with your own hero/product photo -->
+      <img src="https://placehold.co/320x220/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image of a goat wearing horse legs — replace with real photo">
+      <div class="hero-card-info">
+        <h3>Thunder, age 4</h3>
+        <span>Standard Horse Leg Set · 2 miles away</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT (what the business does)
+       ============================================ -->
+  <section class="about" id="about">
+    <div class="container about-content">
+      <div class="about-text">
+        <p class="section-label">About Us</p>
+        <h2>Mobility, Matched.</h2>
+        <p>Leggedy Benz designs and fits high-quality horse legs for goats with mobility challenges. Every set is custom-built for comfort, durability, and confidence — because every goat deserves a great match.</p>
+        <p>Founded by a team of veterinarians and prosthetic specialists, we've helped hundreds of goats get back on their feet (all four of them).</p>
+      </div>
+      <div class="about-image">
+        <!-- PLACEHOLDER IMAGE: replace with a real photo of your team, workshop, or a fitted goat -->
+        <img src="https://placehold.co/500x400/FF9A8B/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for about section — replace with real photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PRODUCTS / SERVICES
+       ============================================ -->
+  <section class="products" id="products">
+    <div class="container">
+      <p class="section-label">Our Lineup</p>
+      <h2 class="section-title">Products & Services</h2>
+      <div class="card-grid">
+
+        <div class="product-card">
+          <!-- PLACEHOLDER IMAGE: replace with real product photo -->
+          <img src="https://placehold.co/400x180/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for Standard Horse Leg Set — replace with real photo">
+          <div class="product-info">
+            <h3>Standard Horse Leg Set</h3>
+            <p>Durable, all-purpose horse legs for everyday grazing and mild trotting.</p>
+            <span class="match-badge">It's a Match!</span>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <!-- PLACEHOLDER IMAGE: replace with real product photo -->
+          <img src="https://placehold.co/400x180/E0245E/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for Custom Fitting Service — replace with real photo">
+          <div class="product-info">
+            <h3>Custom Fitting Service</h3>
+            <p>One-on-one consultation and precision fitting for your goat's unique needs.</p>
+            <span class="match-badge">It's a Match!</span>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <!-- PLACEHOLDER IMAGE: replace with real product photo -->
+          <img src="https://placehold.co/400x180/FF9A8B/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for Rugged Trail Legs — replace with real photo">
+          <div class="product-info">
+            <h3>Rugged Trail Legs</h3>
+            <p>Reinforced legs built for rocky terrain and adventurous goats.</p>
+            <span class="match-badge">It's a Match!</span>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <!-- PLACEHOLDER IMAGE: replace with real product photo -->
+          <img src="https://placehold.co/400x180/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder image for Maintenance & Repair — replace with real photo">
+          <div class="product-info">
+            <h3>Maintenance & Repair</h3>
+            <p>Keep your goat's legs in top shape with regular tune-ups and repairs.</p>
+            <span class="match-badge">It's a Match!</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       GALLERY (photos)
+       ============================================ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="section-label">See Them In Action</p>
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery-grid">
+
+        <div class="gallery-item">
+          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
+          <img src="https://placehold.co/300x200/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 1 — replace with real photo">
+          <p class="gallery-caption">Daisy taking her first steps</p>
+        </div>
+
+        <div class="gallery-item">
+          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
+          <img src="https://placehold.co/300x200/E0245E/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 2 — replace with real photo">
+          <p class="gallery-caption">Custom fitting session</p>
+        </div>
+
+        <div class="gallery-item">
+          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
+          <img src="https://placehold.co/300x200/FF9A8B/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 3 — replace with real photo">
+          <p class="gallery-caption">Trail-ready and confident</p>
+        </div>
+
+        <div class="gallery-item">
+          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
+          <img src="https://placehold.co/300x200/FD5068/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 4 — replace with real photo">
+          <p class="gallery-caption">Happy customer, happy goat</p>
+        </div>
+
+        <div class="gallery-item">
+          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
+          <img src="https://placehold.co/300x200/E0245E/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 5 — replace with real photo">
+          <p class="gallery-caption">Workshop craftsmanship</p>
+        </div>
+
+        <div class="gallery-item">
+          <!-- PLACEHOLDER IMAGE: replace with real gallery photo -->
+          <img src="https://placehold.co/300x200/FF9A8B/FFFFFF?text=PLACEHOLDER+IMAGE" alt="Placeholder gallery image 6 — replace with real photo">
+          <p class="gallery-caption">Ready for adventure</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT
+       ============================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="section-label" style="color: var(--color-text-light);">Get In Touch</p>
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-box">
+        <p>📧 Email: <a href="mailto:hello@leggedybenz.com">hello@leggedybenz.com</a></p>
+        <p>📞 Phone: (555) 123-4567</p>
+        <p>📍 Location: 123 Pasture Lane, Goatville, USA</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Leggedy Benz. All rights reserved. | Made with ❤️ for goats everywhere.</p>
+  </footer>
+
+</body>
+</html>
